@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "740498130312",
+    "project_id": "reactnative-firebase1",
+    "storage_bucket": "reactnative-firebase1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:740498130312:android:0f5e3a9ccb2203e0d3e63d",
+        "android_client_info": {
+          "package_name": "com.reactnative"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "740498130312-fpc8ha50m95mgg80f2dag2ielccgkncg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.reactnative",
+            "certificate_hash": "e2d1f7173856bf1786b72ed2efae539492a540b2"
+          }
+        },
+        {
+          "client_id": "740498130312-i52h2ner9kb6uli4pu8l3f77d20s279u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDg56Zau7Ihme4lUtABWn3uw4DK3FVwVAo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "740498130312-i52h2ner9kb6uli4pu8l3f77d20s279u.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

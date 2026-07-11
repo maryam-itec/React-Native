@@ -1,0 +1,16 @@
+export const users = [
+    {id: '1', name: 'Maryam', email: 'maryam@gmail.com'},
+    {id: '2', name: 'Akbar', email: 'akbar@gmail.com'},
+    {id: '3', name: 'Zahra', email: 'zahra@gmail.com'},
+    {id: '4', name: 'Mano', email: 'maryam@gmail.com'},
+    {id: '5', name: 'Taqdees', email: 'taqdees@gmail.com'},
+    {id: '6', name: 'Mahnoor', email: 'mahnoor@gmail.com'},
+    {id: '7', name: 'Ayesha', email: 'ayesha@gmail.com'},
+    {id: '8', name: 'khan', email: 'khan@gmail.com'},
+    {id: '9', name: 'Ali', email: 'ali@gmail.com'},
+    {id: '10', name: 'Mahrosh', email: 'mahrosh@gmail.com'},
+    {id: '11', name: 'Ayesha', email: 'ayesha@gmail.com'},
+    {id: '12', name: 'khan', email: 'khan@gmail.com'},
+    {id: '13', name: 'Ali', email: 'ali@gmail.com'},
+    {id: '14', name: 'Mahrosh', email: 'mahrosh@gmail.com'},
+];
